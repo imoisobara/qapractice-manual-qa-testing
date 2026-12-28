@@ -13,7 +13,7 @@ The objective was to apply fundamental manual testing concepts, evaluate applica
 - Gain practical experience with QA documentation.
 
 ## Scope of Testing
-Input, Buttons, Check box, Select, Text Area, New Tab, Alert, Drag and Drop, Pop-up
+Input, Buttons, Check box, Select, Text Area, New Tab, Alert, Drag and Drop, Pop-up functionality
 
 ## Testing Approach
 - Manual functional testing
